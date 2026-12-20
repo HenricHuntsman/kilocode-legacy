@@ -1,3 +1,5 @@
+> **Repository scope:** Historical Kilo IDE code retained for study and recovery. This checkout does not provide an official supported Kilo release. Preserve upstream notices and use the current upstream project for supported releases.
+
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=kilocode.Kilo-Code"><img src="https://raster.shields.io/badge/VS_Code_Marketplace-007ACC?style=flat&logo=visualstudiocode&logoColor=white" alt="VS Code Marketplace"></a>
   <a href="https://x.com/kilocode"><img src="https://raster.shields.io/badge/kilocode-000000?style=flat&logo=x&logoColor=white" alt="X (Twitter)"></a>
